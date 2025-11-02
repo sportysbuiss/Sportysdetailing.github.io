@@ -1,0 +1,275 @@
+<link rel="stylesheet" href="css/style.css">
+
+
+
+
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sportys Auto Detailing — Mobile & Workshop Detailing</title>
+  <meta name="description" content="Sportys Auto Detailing — Premium mobile and workshop car detailing across Brisbane & the Sunshine Coast." />
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Favicon (inline SVG) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%23062a50'/><text x='50' y='64' font-size='56' text-anchor='middle' fill='%23f97316' font-family='Arial Black'>S</text></svg>" />
+
+  <style>
+    :root{
+      --deep-1:#031025;
+      --deep-2:#062a50;
+      --accent:#f97316;
+      --accent-2:#ffb86b;
+      --card:#071022;
+      --muted:#9aa8bf;
+    }
+    body{
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg,var(--deep-1),var(--deep-2));
+      color: #e6eef8;
+      -webkit-font-smoothing:antialiased;
+    }
+    .logo-text{
+      font-weight:900;
+      font-size:1.25rem;
+      letter-spacing:0.6px;
+      background: linear-gradient(90deg,var(--accent),var(--accent-2));
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+      display:inline-block;
+      animation: shine 4s linear infinite;
+      background-size:200% 100%;
+    }
+    @keyframes shine{from{background-position:0% 0%} to{background-position:200% 0%}}
+    .btn-accent{
+      background: linear-gradient(90deg,var(--accent),#ff9a3d);
+      color: #061022;
+      font-weight:700;
+      padding:.6rem 1rem;
+      border-radius:.6rem;
+      box-shadow:0 8px 30px rgba(249,115,22,.12);
+      transition: transform .18s, box-shadow .18s;
+    }
+    .btn-accent:hover{transform:translateY(-3px); box-shadow:0 18px 40px rgba(249,115,22,.18);}
+    .card{background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius:12px; box-shadow: 0 12px 30px rgba(0,0,0,0.45); padding:1rem;}
+    .muted{color:var(--muted);}
+    a { text-decoration: none; }
+    /* floating call button mobile */
+    .call-fab{position:fixed; right:18px; bottom:18px; z-index:60; width:56px; height:56px; border-radius:999px; display:flex; align-items:center; justify-content:center; box-shadow:0 10px 30px rgba(0,0,0,0.4); background:linear-gradient(90deg,var(--accent),#ff9a3d);}
+    .call-fab a{color:#061022; font-weight:800;}
+    /* subtle fade-in for sections */
+    .reveal{opacity:0; transform:translateY(8px); transition: all .6s ease; will-change: opacity, transform;}
+    .reveal.visible{opacity:1; transform:translateY(0);}
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+    <div class="flex items-center gap-4">
+      <div class="w-12 h-12 rounded-full bg-gradient-to-tr from-[#052c5c] to-[#03203a] flex items-center justify-center shadow-lg">
+        <!-- small car icon -->
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M3 12c0-5 4-9 9-9s9 4 9 9" stroke="#f97316" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div>
+        <div class="logo-text">Sportys Auto Detailing</div>
+        <div class="text-xs muted">Mobile & Workshop Detailing — Brisbane & Sunshine Coast</div>
+      </div>
+    </div>
+    <div class="flex items-center gap-3">
+      <a href="#booking" class="btn-accent hidden md:inline-block">Book Now</a>
+      <a href="tel:+61466983367" class="text-sm muted md:ml-4">0466 983 367</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="relative">
+    <img src="https://images.unsplash.com/photo-1542367597-07a0a7bfa3d5?auto=format&fit=crop&w=1600&q=80" alt="dark sports car workshop" class="w-full h-[560px] object-cover brightness-75" />
+    <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-6">
+      <div class="max-w-4xl">
+        <h1 class="text-4xl md:text-6xl font-extrabold leading-tight text-white drop-shadow-lg">Bring the Showroom Shine Back</h1>
+        <p class="mt-4 text-lg muted max-w-2xl mx-auto">Premium mobile and workshop car detailing — ceramic coatings, paint correction and interior restoration across Brisbane & the Sunshine Coast.</p>
+        <div class="mt-6 flex items-center justify-center gap-4">
+          <a href="#booking" class="btn-accent px-8 py-3 rounded-lg">Book a Detail</a>
+          <a href="#services" class="text-sm muted px-4 py-2 rounded-md border border-white/10">View Services</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-6 py-12">
+
+    <!-- About -->
+    <section id="about" class="reveal" data-reveal>
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <h2 class="text-3xl font-bold text-orange-400">About Sportys</h2>
+          <p class="mt-4 muted">Sportys Auto Detailing delivers professional, reliable and convenient car detailing to Brisbane & the Sunshine Coast. We combine pro-grade products with experienced technicians to deliver long-lasting results — whether at your home, workplace or in our workshop.</p>
+          <ul class="mt-4 grid sm:grid-cols-2 gap-2">
+            <li class="card"><strong>Mobile & Workshop</strong><div class="muted text-sm">Flexible appointments to suit you</div></li>
+            <li class="card"><strong>Premium Products</strong><div class="muted text-sm">Ceramic coatings, sealants & protection</div></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 class="font-bold">Why choose Sportys?</h3>
+          <p class="muted mt-2">Fast turnarounds, transparent pricing and a guarantee of satisfaction — our goal is to make the detailing process simple and stress-free.</p>
+          <div class="mt-4 flex gap-3">
+            <div class="p-3 card"><div class="font-semibold">Service Area</div><div class="muted text-sm">Brisbane & Sunshine Coast</div></div>
+            <div class="p-3 card"><div class="font-semibold">Phone</div><div class="muted text-sm">0466 983 367</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="mt-12 reveal" data-reveal>
+      <h2 class="text-3xl font-bold text-orange-400">Our Services</h2>
+      <p class="muted mt-2">Tailored packages for cars, SUVs and fleets — choose mobile or in-workshop service.</p>
+      <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <article class="card p-6">
+          <h4 class="font-bold">Exterior Detail</h4>
+          <p class="muted text-sm mt-2">Hand wash, clay decontamination, machine polish and sealant for a deep gloss.</p>
+          <div class="mt-4 flex items-center justify-between"><div class="font-semibold">$200</div><a href="#booking" class="text-sm muted">Book</a></div>
+        </article>
+        <article class="card p-6">
+          <h4 class="font-bold">Interior Deep Clean</h4>
+          <p class="muted text-sm mt-2">Steam cleaning, stain removal, leather care and odour treatment.</p>
+          <div class="mt-4 flex items-center justify-between"><div class="font-semibold">$200</div><a href="#booking" class="text-sm muted">Book</a></div>
+        </article>
+        <article class="card p-6">
+          <h4 class="font-bold">Ceramic Coating</h4>
+          <p class="muted text-sm mt-2">Professional-grade coatings for long-lasting protection and gloss.</p>
+          <div class="mt-4 flex items-center justify-between"><div class="font-semibold">$500+</div><a href="#booking" class="text-sm muted">Book</a></div>
+        </article>
+        <article class="card p-6">
+          <h4 class="font-bold">Paint Correction</h4>
+          <p class="muted text-sm mt-2">Multi-stage polishing to remove swirls and restore clarity.</p>
+          <div class="mt-4 flex items-center justify-between"><div class="font-semibold">Quote</div><a href="#booking" class="text-sm muted">Book</a></div>
+        </article>
+        <article class="card p-6">
+          <h4 class="font-bold">Mobile Detailing</h4>
+          <p class="muted text-sm mt-2">We come to you for convenient at-location service.</p>
+          <div class="mt-4 flex items-center justify-between"><div class="font-semibold">$200</div><a href="#booking" class="text-sm muted">Book</a></div>
+        </article>
+        <article class="card p-6">
+          <h4 class="font-bold">Fleet & Commercial</h4>
+          <p class="muted text-sm mt-2">Custom plans and scheduled maintenance for businesses and fleets.</p>
+          <div class="mt-4 flex items-center justify-between"><div class="font-semibold">POA</div><a href="#booking" class="text-sm muted">Contact</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="mt-12 reveal" data-reveal>
+      <h2 class="text-3xl font-bold text-orange-400">Before & After</h2>
+      <p class="muted mt-2">Real results from our team — honest photos of our work.</p>
+      <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="card overflow-hidden"><img src="images/1.png" alt="1" class="w-full h-48 object-cover"></div>
+        <div class="card overflow-hidden"><img src="images/2.png" alt="2" class="w-full h-48 object-cover"></div>
+        <div class="card overflow-hidden"><img src="images/3.png" alt="3" class="w-full h-48 object-cover"></div>
+        <div class="card overflow-hidden"><img src="images/4.png" alt="4" class="w-full h-48 object-cover"></div>
+        <div class="card overflow-hidden"><img src="images/5.png" alt="5" class="w-full h-48 object-cover"></div>
+        <div class="card overflow-hidden"><img src="images/6.png" alt="6" class="w-full h-48 object-cover"></div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="mt-12 reveal" data-reveal>
+      <h2 class="text-3xl font-bold text-orange-400">What customers say</h2>
+      <div class="mt-6 grid md:grid-cols-2 gap-6">
+        <div class="card p-5">
+          <p class="muted text-sm">"Quick, friendly and the car looked brand new. Highly recommend."</p>
+          <div class="mt-3 font-semibold">— A. Parker</div>
+        </div>
+        <div class="card p-5">
+          <p class="muted text-sm">"Great attention to detail and excellent service. Will use again."</p>
+          <div class="mt-3 font-semibold">— S. Nguyen</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking -->
+    <section id="booking" class="mt-12 reveal" data-reveal>
+      <h2 class="text-3xl font-bold text-orange-400">Book a Service</h2>
+      <form name="booking" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" action="/?success=true" class="mt-4 card p-6 space-y-4 max-w-3xl">
+        <input type="hidden" name="form-name" value="booking" />
+        <p class="hidden"><label>Don’t fill this out if you’re human: <input name="bot-field" /></label></p>
+        <div class="grid sm:grid-cols-2 gap-3">
+          <input name="name" required placeholder="Full name" class="w-full p-3 rounded bg-[#071022] border border-slate-700 text-white" />
+          <input name="phone" required placeholder="Phone" class="w-full p-3 rounded bg-[#071022] border border-slate-700 text-white" />
+        </div>
+        <input name="email" required type="email" placeholder="Email" class="w-full p-3 rounded bg-[#071022] border border-slate-700 text-white" />
+        <select name="service" class="w-full p-3 rounded bg-[#071022] border border-slate-700 text-white">
+          <option>Full Detail</option><option>Exterior Detail</option><option>Interior Deep Clean</option><option>Ceramic Coating</option><option>Fleet Service</option>
+        </select>
+        <textarea name="notes" placeholder="Preferred date, location, vehicle details" class="w-full p-3 rounded bg-[#071022] border border-slate-700 text-white"></textarea>
+        <div class="flex items-center gap-3">
+          <button type="submit" class="btn-accent">Send Booking</button>
+          <a href="tel:+61466983367" class="muted">Or call 0466 983 367</a>
+        </div>
+      </form>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="mt-12 reveal" data-reveal>
+      <h2 class="text-3xl font-bold text-orange-400">Contact</h2>
+      <div class="mt-4 grid md:grid-cols-2 gap-6 items-start">
+        <div class="card p-6">
+          <h4 class="font-bold">Get in touch</h4>
+          <p class="muted mt-2">Email: <a href="mailto:sportysautodetailing@gmail.com" class="text-orange-300">sportysautodetailing@gmail.com</a></p>
+          <p class="muted mt-1">Phone: <a href="tel:+61466983367" class="text-orange-300">0466 983 367</a></p>
+          <p class="muted mt-1">Service Area: Brisbane & Sunshine Coast</p>
+        </div>
+        <div class="card p-0 overflow-hidden">
+          <iframe class="w-full h-72 border-0" src="https://www.google.com/maps?q=brisbane+queensland&output=embed" title="service area"></iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="py-8 text-center muted">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-sm">Sportys Auto Detailing — Brisbane & Sunshine Coast © 2025</div>
+      <div class="text-sm mt-1">sportysautodetailing@gmail.com | 0466 983 367</div>
+    </div>
+  </footer>
+
+  <!-- Floating call button -->
+  <div class="call-fab md:hidden">
+    <a href="tel:+61466983367" aria-label="Call now">📞</a>
+  </div>
+
+  <!-- Success popup -->
+  <div id="thankyou" class="fixed inset-0 flex items-end md:items-center justify-center pointer-events-none">
+    <div id="thankyouCard" class="bg-[#071022] text-white rounded-lg shadow-lg p-5 mb-8 md:mb-0 transform translate-y-8 opacity-0 transition-all duration-300 max-w-md w-full mx-4">
+      <h4 class="font-bold text-lg text-orange-400">Booking received — we’ll be in touch shortly.</h4>
+      <div class="mt-4 text-right"><button id="thankClose" class="px-3 py-2 rounded bg-slate-700 hover:bg-slate-600 text-white">Close</button></div>
+    </div>
+  </div>
+
+  <script>
+    // reveal on scroll
+    document.addEventListener('DOMContentLoaded', function(){
+      const els = document.querySelectorAll('[data-reveal]');
+      function reveal(){
+        els.forEach(e=>{
+          const r = e.getBoundingClientRect();
+          if(r.top < window.innerHeight - 80){ e.classList.add('visible'); }
+        });
+      }
+      reveal();
+      window.addEventListener('scroll', reveal);
+      // thank-you popup handling
+      function q(n){return new URLSearchParams(window.location.search).get(n);}
+      const card=document.getElementById('thankyouCard'), wrap=document.getElementById('thankyou'), close=document.getElementById('thankClose');
+      if(q('success')==='true'){ card.style.transform='translateY(0)'; card.style.opacity='1'; wrap.style.pointerEvents='auto'; if(window.history.replaceState){window.history.replaceState({},document.title,window.location.pathname);} }
+      close && close.addEventListener('click', ()=>{ card.style.transform='translateY(20px)'; card.style.opacity='0'; wrap.style.pointerEvents='none'; });
+    });
+  </script>
+
+</body>
+</html>
